@@ -1,16 +1,13 @@
-## Hi there 👋
+## Olá pessoal, tudo bem com vocẽs?
 
-<!--
-**Danone-chan/Danone-chan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🩷 Sou estudante.
 
-Here are some ideas to get you started:
+- 💮 Gosto de animes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌸 Gosto de jogar com meus amigos.
+
+- 🌷 Gosto de ouvir musicas em outras linguas.
+
+- 🍭 Gosto de conversar sobre animes.
+
+- 🌺 Gosto de chocolate Branco.
