@@ -12,4 +12,5 @@
 
 - 🌺 Gosto de chocolate Branco.
 
-![](https://www.magazine-hd.com/apps/wp/top-personagens-femininas-animes-yona/)
+https://www.magazine-hd.com/apps/wp/top-personagens-femininas-animes-yona/
+
