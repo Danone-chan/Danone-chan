@@ -1,4 +1,4 @@
-## Olá pessoal, tudo bem com vocẽs?
+## Olá pessoal, tudo bem com vocês?
 
 - 🩷 Sou estudante.
 
