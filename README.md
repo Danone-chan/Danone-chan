@@ -12,6 +12,6 @@
 
 - 🌺 Gosto de chocolate Branco.
 
-<img width="426" height="240" alt="image" src="https://github.com/user-attachments/assets/f9c99327-f292-4e78-8053-cd8070118c60" />
+![](https://media.tenor.com/5uUT1GT8EoAAAAAC/akatsuki-no-yona-yona.gif)
 
 
